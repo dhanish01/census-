@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Awareness Campaign 2027 Census of India</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+}
+
+.container{
+    width: 750px;
+    margin: 20px auto;
+    background: white;
+    padding: 15px;
+    border: 1px solid #ccc;
+}
+
+.banner{
+    width: 100%;
+    height: auto;
+    border: 2px solid black;
+}
+
+.info-box{
+    background-color: #eef6e9;
+    border: 1px solid #b6c9a9;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+.info-box ul{
+    margin: 0;
+    padding-left: 20px;
+}
+
+.form-box{
+    border: 1px solid #d0d0d0;
+    margin-top: 15px;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+.question{
+    margin-bottom: 20px;
+}
+
+.question p{
+    font-weight: bold;
+    color: #1d3557;
+}
+
+.options{
+    display: flex;
+    gap: 60px;
+    flex-wrap: wrap;
+    margin-top: 8px;
+}
+
+button{
+    background-color: #1f5fbf;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover{
+    background-color: #174a96;
+}
+
+.center{
+    text-align: center;
+}
+
+.small{
+    font-size: 14px;
+    color: gray;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Banner Image -->
+    <img src="banner.jpg" alt="Census Banner" class="banner">
+
+    <!-- Information Box -->
+    <div class="info-box">
+        <ul>
+            <li>The first population census since 2011.</li>
+            <li>Delayed from 2021 mainly because of the COVID-19 pandemic.</li>
+            <li>The Government has approved a budget of about ₹11,718 crore for the exercise.</li>
+            <li>Conducted in 2 phases.</li>
+        </ul>
+    </div>
+
+    <!-- Survey Form -->
+    <div class="form-box">
+
+        <!-- Age -->
+        <div class="question">
+            <p>1. Age</p>
+
+            <div class="options">
+                <label><input type="radio" name="age"> 10–20 years</label>
+                <label><input type="radio" name="age"> 21–40 years</label>
+                <label><input type="radio" name="age"> 41–60 years</label>
+                <label><input type="radio" name="age"> Above 60 years</label>
+            </div>
+        </div>
+
+        <!-- Gender -->
+        <div class="question">
+            <p>2. Gender</p>
+
+            <div class="options">
+                <label><input type="radio" name="gender"> M</label>
+                <label><input type="radio" name="gender"> F</label>
+            </div>
+        </div>
+
+        <!-- Area -->
+        <div class="question">
+            <p>3. Area of residence</p>
+
+            <div class="options">
+                <label><input type="radio" name="area"> Rural</label>
+                <label><input type="radio" name="area"> Urban</label>
+            </div>
+        </div>
+
+        <!-- Education -->
+        <div class="question">
+            <p>4. Highest Education Level 
+            <span class="small">(Select all that apply)</span></p>
+
+            <div class="options">
+                <label><input type="checkbox"> Primary School</label>
+                <label><input type="checkbox"> Secondary School</label>
+                <label><input type="checkbox"> Higher Secondary</label>
+                <label><input type="checkbox"> Graduate</label>
+                <label><input type="checkbox"> Postgraduate</label>
+                <label><input type="checkbox"> Other</label>
+            </div>
+        </div>
+
+        <!-- Awareness -->
+        <div class="question">
+            <p>5. Have you heard about Census 2027?</p>
+
+            <div class="options">
+                <label><input type="radio" name="heard"> Yes</label>
+                <label><input type="radio" name="heard"> No</label>
+            </div>
+        </div>
+
+        <!-- Importance -->
+        <div class="question">
+            <p>6. Do you think census data is important for the country?</p>
+
+            <div class="options">
+                <label><input type="radio" name="important"> Yes</label>
+                <label><input type="radio" name="important"> No</label>
+                <label><input type="radio" name="important"> Not Sure</label>
+            </div>
+        </div>
+
+        <!-- Benefits -->
+        <div class="question">
+            <p>7. Which sector benefits the most from census data? 
+            <span class="small">(Select all that apply)</span></p>
+
+            <div class="options">
+                <label><input type="checkbox"> Education</label>
+                <label><input type="checkbox"> Healthcare</label>
+                <label><input type="checkbox"> Employment</label>
+                <label><input type="checkbox"> Transport</label>
+                <label><input type="checkbox"> All of these</label>
+            </div>
+        </div>
+
+        <!-- Submit -->
+        <div class="center">
+            <button type="submit">Submit Survey</button>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
